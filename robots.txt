@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jicy0922-source.github.io/sitemap.xml

@@ -1,0 +1,20 @@
+# Jicy Prints free tools
+
+> Free browser tools that turn what you type into a printable page. No sign-up. What you type stays in your browser. Made in Korea. Pages are in English.
+
+## Korean names
+- [Your name in Korean](https://jicy0922-source.github.io/name-in-korean/): Type an English first name and see the usual Korean (Hangul) spelling, how each letter sounds, and how to say it. 193 names, for example Liam is 리암, Emma is 엠마, Olivia is 올리비아.
+- [Seollal envelope maker](https://jicy0922-source.github.io/seollal-envelope/): Print a Korean New Year (Seollal) money envelope with a name written in Korean. Fits a US dollar bill. US Letter or A4.
+
+## Korean first birthday
+- [Doljabi items and their meanings](https://jicy0922-source.github.io/doljabi-items/): What each doljabi object means at a Korean first birthday (doljanchi), what to use at home, a safety check for a one-year-old, and a free printable checklist.
+
+## Vacation rental hosts
+- [Wi-Fi sign maker](https://jicy0922-source.github.io/wifi-sign-maker/): Make a printable Wi-Fi sign with a QR code guests can scan to connect.
+- [Check-out card maker](https://jicy0922-source.github.io/checkout-card-maker/): A one-page check-out card for rental guests in English and up to four more languages (8 to choose from). Print it or copy it as a message.
+
+## Home bakers
+- [Recipe cost calculator](https://jicy0922-source.github.io/recipe-cost-calculator/): Add ingredients, packaging and your time, and see what one cookie, cupcake or cake really costs.
+
+## Paid printables
+- [Jicy Prints on Gumroad](https://jicy.gumroad.com/): Paid kits that go further than the free tools, such as name worksheets in Korean and a doljanchi host kit.

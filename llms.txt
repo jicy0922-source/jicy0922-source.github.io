@@ -17,4 +17,4 @@
 - [Recipe cost calculator](https://jicy0922-source.github.io/recipe-cost-calculator/): Add ingredients, packaging and your time, and see what one cookie, cupcake or cake really costs.
 
 ## Paid printables
-- [Jicy Prints on Gumroad](https://jicy.gumroad.com/): Paid kits that go further than the free tools, such as name worksheets in Korean and a doljanchi host kit.
+- [Jicy Prints on Gumroad](https://jicy.gumroad.com/?utm_source=github_tool&utm_medium=referral&utm_campaign=hub): Paid kits that go further than the free tools, such as name worksheets in Korean and a doljanchi host kit.
